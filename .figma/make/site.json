@@ -1,0 +1,11 @@
+{
+  "title": "Seval Trading",
+  "description": "Explore examples of AI-generated designs and discover how the tool can help turn ideas into polished web experiences.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
