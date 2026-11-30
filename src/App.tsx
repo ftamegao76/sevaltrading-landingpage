@@ -495,7 +495,7 @@ export default function App() {
             <div>
               <span className="contact-label">GIVE US A CALL</span>
               <a href="tel:+5512997158669">+55 12 99715 8669</a>
-              <a href="tel:+18187321817">+1 818 732 1817</a>
+              <a href="tel:+14242492834">+1 424 249 2834</a>
             </div>
             <div>
               <span className="contact-label">LET’S CONNECT</span>
