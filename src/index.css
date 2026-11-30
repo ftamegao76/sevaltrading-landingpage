@@ -641,7 +641,8 @@ h2 span {
 }
 .team-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: minmax(0, 400px);
+  justify-content: center;
   gap: 23px;
 }
 .person-card {
