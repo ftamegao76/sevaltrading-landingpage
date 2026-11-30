@@ -487,7 +487,7 @@ export default function App() {
             <div>
               <span className="contact-label">SÃO JOSÉ DOS CAMPOS, BRAZIL</span>
               <p>
-                Av. São João, 2405 · Sala 16-103
+                Av. São João, 2405 · Sala 7-117
                 <br />
                 São José dos Campos, SP · 12242-750
               </p>
