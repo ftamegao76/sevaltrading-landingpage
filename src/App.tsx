@@ -96,22 +96,7 @@ const team = [
     image: "a27056_80aef3fc09744cf0a093dc6c512c1224~mv2.jpg",
     bio: "Graduated in International Business in Brazil, with an MBA from Universidade de São Paulo (USP), postgraduate study in Internet Marketing Strategy at Harvard University HESA, and international relations courses at Leiden University and the University of Geneva. He has more than 15 years of experience in trading, business and marketing, organizing business rounds, trade missions and sales generation.",
   },
-  {
-    name: "Renata Porteiro",
-    role: "Spain Manager",
-    email: "renata@sevaltrading.com",
-    phone: "+34-669-15-97-47",
-    image: "a27056_dafd15f73e7b414893815097a4a8532a~mv2.jpg",
-    bio: "Graduated in International Trade at ICEX, the Spanish Government Institute for Foreign Trade, with an MBA from IE Business School Madrid. Experienced in customer and product research, B2B and international trade negotiations. Her expertise includes European market analysis, strategic planning and business monitoring, with extensive experience in Latin American and Asian markets.",
-  },
-  {
-    name: "Diego Cabral",
-    role: "Marketing",
-    email: "diego@sevaltrading.com",
-    phone: "+34-692-09-58-11",
-    image: "a27056_4a2c4bb6d4ee425c84edb09bc687c4d9~mv2.jpg",
-    bio: "An advertising professional with a degree in social communication from Anhembi Morumbi and a master's in special projects management and copywriting from ESPM. He studied cinema in Spain and creative art in London, and has 17 years of strategic and creative planning experience. He has organized major exhibitions, fairs and events throughout Brazil for companies including Mercedes-Benz, Unilever, Philips, Bayer and Diageo.",
-  },
+
 ];
 
 type Detail = { title: string; text: string; eyebrow: string; email?: string; phone?: string };
