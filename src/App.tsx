@@ -368,7 +368,7 @@ export default function App() {
             <div className="language-note">
               <Globe />
               <p>
-                We speak your language.<span>Arabic · Portuguese · Spanish · English · French</span>
+                We speak your language.<span>Portuguese · Spanish · English · French</span>
               </p>
             </div>
             <a className="text-link" href="#team">
